@@ -763,6 +763,11 @@ def render_readme(d, cfg):
               .replace("{{LINKS}}", " · ".join(parts))
               .replace("{{PROJECTS}}", projects)
               .replace("{{ACTIVITY}}", activity))
+    # Cache-busting: GitHub caches README images, so point them at raw URLs with a
+    # version stamp that changes on every run. The profile then shows fresh images.
+    base = f"https://raw.githubusercontent.com/{cfg['login']}/{cfg['login']}/{cfg.get('branch', 'main')}/assets/"
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
+    out = re.sub(r'src="\./assets/([^"?]+\.svg)"', lambda m: f'src="{base}{m.group(1)}?v={stamp}"', out)
     README_PATH.write_text(out, encoding="utf-8")
 
 
