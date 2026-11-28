@@ -1,0 +1,27 @@
+{
+  "login": "FarahBaraket-03",
+  "display_name": "Farah Baraket",
+  "tagline": "Software engineering student at the Faculté des Sciences de Tunis. I build multi-agent AI apps and ship them with DevOps & MLOps practices.",
+  "show_current_repo": false,
+  "school": "FST",
+  "location": {
+    "name": "Ariana",
+    "latitude": 36.8625,
+    "longitude": 10.1956,
+    "timezone": "Africa/Tunis"
+  },
+  "projects": [
+    "Beyond-Discounts",
+    "Harissa-_chatbot_Q-A",
+    "IGL5-G2-EventsProjetcs",
+    "MicroServices-FST_Events"
+  ],
+  "max_projects": 4,
+  "show_activity": true,
+  "links": {
+    "github": "https://github.com/FarahBaraket-03",
+    "linkedin": "https://www.linkedin.com/in/farah-baraket-4a4aa324b/",
+    "portfolio": "",
+    "email": "fbaraket48@gmail.com"
+  }
+}
