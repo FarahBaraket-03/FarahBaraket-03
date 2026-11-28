@@ -9,7 +9,7 @@
 
 The window shows the weather in Ariana right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
-[GitHub](https://github.com/FarahBaraket-03)
+[GitHub](https://github.com/FarahBaraket-03) · [LinkedIn](https://www.linkedin.com/in/farah-baraket-4a4aa324b/) · [Email](mailto:fbaraket48@gmail.com)
 
 <img src="./assets/about.svg" width="100%" alt="About me" />
 
