@@ -2,7 +2,7 @@ name: Update pixel profile
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours (weather, clock, commits)
+    - cron: "17 */1 * * *"   # every 1 hours (weather, clock, commits)
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
     branches: [main]
