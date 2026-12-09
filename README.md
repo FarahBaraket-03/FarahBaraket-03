@@ -4,27 +4,27 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/room.svg?v=202612090045" width="100%" alt="Pixel room: the window shows live weather, the monitor scrolls recent commits, the shelf holds one book per language" />
+  <img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/room.svg?v=202612091250" width="100%" alt="Pixel room: the window shows live weather, the monitor scrolls recent commits, the shelf holds one book per language" />
 </div>
 
 The window shows the weather in Ariana right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
 [GitHub](https://github.com/FarahBaraket-03) · [LinkedIn](https://www.linkedin.com/in/farah-baraket-4a4aa324b/) · [Email](mailto:fbaraket48@gmail.com)
 
-<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/about.svg?v=202612090045" width="100%" alt="About me" />
+<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/about.svg?v=202612091250" width="100%" alt="About me" />
 
-<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/stats.svg?v=202612090045" width="100%" alt="Commits, pull requests, stars and best streak" />
+<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/stats.svg?v=202612091250" width="100%" alt="Commits, pull requests, stars and best streak" />
 
-<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/header-projects.svg?v=202612090045" width="100%" alt="Projects" />
+<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/header-projects.svg?v=202612091250" width="100%" alt="Projects" />
 
 <p align="center">
-  <a href="https://github.com/FarahBaraket-03/navi_landing_page"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/navi-landing-page.svg?v=202612090045" width="49%" alt="navi_landing_page" /></a>
-  <a href="https://github.com/FarahBaraket-03/automate-or-die"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/automate-or-die.svg?v=202612090045" width="49%" alt="automate-or-die" /></a>
-  <a href="https://github.com/FarahBaraket-03/IGL5-G2-EventsProjetcs"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/igl5-g2-eventsprojetcs.svg?v=202612090045" width="49%" alt="IGL5-G2-EventsProjetcs" /></a>
-  <a href="https://github.com/FarahBaraket-03/MicroServices-FST_Events"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/microservices-fst-events.svg?v=202612090045" width="49%" alt="MicroServices-FST_Events" /></a>
-  <a href="https://github.com/FarahBaraket-03/Aam-Beji"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/aam-beji.svg?v=202612090045" width="49%" alt="Aam-Beji" /></a>
+  <a href="https://github.com/FarahBaraket-03/navi_landing_page"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/navi-landing-page.svg?v=202612091250" width="49%" alt="navi_landing_page" /></a>
+  <a href="https://github.com/FarahBaraket-03/automate-or-die"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/automate-or-die.svg?v=202612091250" width="49%" alt="automate-or-die" /></a>
+  <a href="https://github.com/FarahBaraket-03/IGL5-G2-EventsProjetcs"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/igl5-g2-eventsprojetcs.svg?v=202612091250" width="49%" alt="IGL5-G2-EventsProjetcs" /></a>
+  <a href="https://github.com/FarahBaraket-03/MicroServices-FST_Events"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/microservices-fst-events.svg?v=202612091250" width="49%" alt="MicroServices-FST_Events" /></a>
+  <a href="https://github.com/FarahBaraket-03/Aam-Beji"><img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/projects/aam-beji.svg?v=202612091250" width="49%" alt="Aam-Beji" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/header-activity.svg?v=202612090045" width="100%" alt="Activity" />
+<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/header-activity.svg?v=202612091250" width="100%" alt="Activity" />
 
-<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/activity.svg?v=202612090045" width="100%" alt="Contribution grid" />
+<img src="https://raw.githubusercontent.com/FarahBaraket-03/FarahBaraket-03/main/assets/activity.svg?v=202612091250" width="100%" alt="Contribution grid" />
